@@ -36,7 +36,7 @@
       </div>
       <div id="unity-warning"> </div>
     </div>
-    <script src="package-loader.js?v=a11dd3cd0b28"></script>
+    <script src="package-loader.js?v=d2e6368f0cd2"></script>
     <script>
       var canvas = document.querySelector("#unity-canvas");
       var gameReady = false;
@@ -87,7 +87,7 @@
       }
 
 
-      var loadingFiles = {"loaderUrl":{"label":"Launcher","total":26021,"loaded":0,"finished":false},"dataUrl":{"label":"Game data (maps, textures & audio)","total":944013878,"loaded":0,"finished":false},"codeUrl":{"label":"Game engine","total":106478343,"loaded":0,"finished":false},"frameworkUrl":{"label":"Runtime","total":554155,"loaded":0,"finished":false}};
+      var loadingFiles = {"loaderUrl":{"label":"Launcher","total":26021,"loaded":0,"finished":false},"dataUrl":{"label":"Game data (maps, textures & audio)","total":944013885,"loaded":0,"finished":false},"codeUrl":{"label":"Game engine","total":106478343,"loaded":0,"finished":false},"frameworkUrl":{"label":"Runtime","total":554155,"loaded":0,"finished":false}};
       function mb(value) { return (value / 1000000).toLocaleString("en-US", {minimumFractionDigits:1, maximumFractionDigits:1}); }
       function renderLoading() {
         var files=Object.values(loadingFiles);
@@ -119,13 +119,13 @@
       renderLoading();
 
       var buildUrl = "Build";
-      var loaderUrl = buildUrl + "/web.loader.js?v=a11dd3cd0b28";
+      var loaderUrl = buildUrl + "/web.loader.js?v=d2e6368f0cd2";
       var config = {
         arguments: [],
         autoSyncPersistentDataPath: true,
-        dataUrl: buildUrl + "/web.data?v=a11dd3cd0b28",
-        frameworkUrl: buildUrl + "/web.framework.js?v=a11dd3cd0b28",
-        codeUrl: buildUrl + "/web.wasm?v=a11dd3cd0b28",
+        dataUrl: buildUrl + "/web.data?v=d2e6368f0cd2",
+        frameworkUrl: buildUrl + "/web.framework.js?v=d2e6368f0cd2",
+        codeUrl: buildUrl + "/web.wasm?v=d2e6368f0cd2",
         streamingAssetsUrl: "StreamingAssets",
         companyName: "Mr. President",
         productName: "Mr. President!",
